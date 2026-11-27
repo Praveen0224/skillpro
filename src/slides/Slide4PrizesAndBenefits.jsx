@@ -82,7 +82,6 @@ function PrizeCard({ item, index, onClick, isActive }) {
       initial={{ opacity: 0, y: 60, rotateX: 15 }}
       whileInView={{ opacity: 1, y: 0, rotateX: 0 }}
       viewport={{ once: true }}
-      transition={{ delay: index * 0.18, duration: 0.75 }}
       whileHover={{ y: -14, scale: 1.035 }}
       whileTap={{ scale: 0.97 }}
 
@@ -97,6 +96,7 @@ function PrizeCard({ item, index, onClick, isActive }) {
       }}
 
       transition={{
+        delay: index * 0.18,
         duration: 0.65,
         ease: "easeInOut",
       }}
