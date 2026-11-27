@@ -97,7 +97,7 @@ export default function Slide1Hero({ onStartPresentation }) {
           </span>
 
           <span className="text-[9px] sm:text-xs font-mono font-bold tracking-[0.12em] text-white/80 uppercase">
-            District Level Mega Competition 2026-2027
+            District Level Mega Competition - 2027
           </span>
         </div>
 
